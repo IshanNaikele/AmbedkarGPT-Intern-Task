@@ -91,7 +91,7 @@ git --version
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/YOUR-USERNAME/AmbedkarGPT-Intern-Task.git
+git clone https://github.com/IshanNaikele/AmbedkarGPT-Intern-Task.git
 cd AmbedkarGPT-Intern-Task
 ```
 
@@ -340,12 +340,12 @@ This is an assignment submission, but suggestions are welcome via issues.
 
 ## 📄 License
 
-[Specify your license - MIT recommended for open source]
+MIT
 
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+- GitHub: [Ishan Naikele](https://github.com/IshanNaikele)
 - Assignment for: Kalpit Pvt Ltd, UK - AI Intern Position
 
 ## 🙏 Acknowledgments
